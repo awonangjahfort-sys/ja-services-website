@@ -953,6 +953,7 @@ const SUBCATS = {
     { key:"shoes",      icon:"\uD83D\uDC5E", en:"Men's shoes",                      fr:"Chaussures homme",                    pri:0, test:i=>/^MSH-/.test(i.id) },
     { key:"bags",       icon:"\uD83D\uDC5C", en:"Handbags & tote bags",             fr:"Sacs \u00E0 main & sacs cabas",          pri:0, test:i=>/^HB-/.test(i.id) },
     { key:"backpacks",  icon:"\uD83C\uDF92", en:"School bags & backpacks",          fr:"Cartables & sacs \u00E0 dos",            pri:0, test:i=>/^BP-/.test(i.id) },
+    { key:"lots",       icon:"\uD83D\uDCE6", en:"Wholesale clearance lots",         fr:"Lots de d\u00E9stockage en gros",       pri:0, test:i=>/^WL-/.test(i.id) },
     { key:"watch",      icon:"\u231A", en:"Watch gift sets",                  fr:"Coffrets montres",                    pri:1, test:i=>/watch/.test(i.n) },
     { key:"perfume",    icon:"\uD83E\uDDF4", en:"Perfume gift sets",                fr:"Coffrets parfums",                    pri:2, test:i=>/perfume/.test(i.n) },
     { key:"sunglasses", icon:"\uD83D\uDD76\uFE0F", en:"Sunglasses gift sets",             fr:"Coffrets lunettes de soleil",         pri:3, test:i=>/sunglass/.test(i.n) },
