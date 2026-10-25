@@ -1,0 +1,57 @@
+{
+ "cat": "FSH",
+ "products": [
+  {
+   "id": "KS-001",
+   "name": {
+    "en": "Kids' twist-lock sports sneakers – teal, orange & black",
+    "fr": "Baskets de sport enfant à molette – turquoise, orange et noir"
+   },
+   "desc": {
+    "en": "Kids' sports sneakers with a twist-lock dial instead of laces (no tying needed), cushioned non-slip sole and water-resistant upper. Swipe the photos to see the details. Contact us for sizes, availability and pricing.",
+    "fr": "Baskets de sport enfant avec molette de serrage rotative à la place des lacets (pas besoin de les nouer), semelle amortissante antidérapante et tige résistante à l'eau. Faites glisser les photos pour voir les détails. Contactez-nous pour les tailles, la disponibilité et le prix."
+   },
+   "images": [
+    "/catalog-img/shoes/KS-001-01.webp",
+    "/catalog-img/shoes/KS-001-02.webp",
+    "/catalog-img/shoes/KS-001-03.webp"
+   ],
+   "cost": "Contact supplier",
+   "moq": "Contact supplier"
+  },
+  {
+   "id": "KS-002",
+   "name": {
+    "en": "Kids' twist-lock sports sneakers – black & white",
+    "fr": "Baskets de sport enfant à molette – noir et blanc"
+   },
+   "desc": {
+    "en": "Kids' sports sneakers with a twist-lock dial instead of laces (no tying needed), cushioned non-slip sole and water-resistant upper. Swipe the photos to see the details. Contact us for sizes, availability and pricing.",
+    "fr": "Baskets de sport enfant avec molette de serrage rotative à la place des lacets (pas besoin de les nouer), semelle amortissante antidérapante et tige résistante à l'eau. Faites glisser les photos pour voir les détails. Contactez-nous pour les tailles, la disponibilité et le prix."
+   },
+   "images": [
+    "/catalog-img/shoes/KS-002-01.webp",
+    "/catalog-img/shoes/KS-002-02.webp"
+   ],
+   "cost": "Contact supplier",
+   "moq": "Contact supplier"
+  },
+  {
+   "id": "KS-003",
+   "name": {
+    "en": "Kids' twist-lock sports sneakers – orange & white",
+    "fr": "Baskets de sport enfant à molette – orange et blanc"
+   },
+   "desc": {
+    "en": "Kids' sports sneakers with a twist-lock dial instead of laces (no tying needed), cushioned non-slip sole and water-resistant upper. Swipe the photos to see the details. Contact us for sizes, availability and pricing.",
+    "fr": "Baskets de sport enfant avec molette de serrage rotative à la place des lacets (pas besoin de les nouer), semelle amortissante antidérapante et tige résistante à l'eau. Faites glisser les photos pour voir les détails. Contactez-nous pour les tailles, la disponibilité et le prix."
+   },
+   "images": [
+    "/catalog-img/shoes/KS-003-01.webp",
+    "/catalog-img/shoes/KS-003-02.webp"
+   ],
+   "cost": "Contact supplier",
+   "moq": "Contact supplier"
+  }
+ ]
+}
