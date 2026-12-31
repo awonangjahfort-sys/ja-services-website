@@ -92,6 +92,10 @@ const I18N = {
   }
 };
 
+/* ===== Added by redesign / referral port ===== */
+Object.assign(I18N.en, {"tagline": "Import Smart, Profit More", "footer_tagline": "Import Smart, Profit More", "footer_wa": "Contact on WhatsApp", "trust1": "Shipping across the world", "trust2": "Mobile Money accepted (MTN)", "trust3": "WhatsApp support", "imp_general_t": "Not sure what to import? Tell us what you need and we'll find the product and supplier.", "imp_general_btn": "Book a general consultation", "imp_join": "Join the J.A Importation WhatsApp community", "imp_general_name": "General Importation Consultation", "imp_general_desc": "Tell us what you want to import and we will help you find the right product and supplier.", "weight": "Weight", "prod_sub": "Items we already have in stock. Choose retail or wholesale, and order on WhatsApp.", "prod_join": "Join the J.A Products WhatsApp community", "mc_learn_t": "What you will learn", "mc_choose_plan": "Choose your plan", "mc_std": "Standard", "mc_prem": "Premium", "mc_pop": "MOST POPULAR", "mc_std_note": "Full training, all topics listed", "mc_prem_note": "Everything in Standard + a free Mystery Box, imported together with the group during the class", "mc_choose_std": "Choose Standard", "mc_choose_prem": "Choose Premium", "mc_usd_note": "USD amounts are approximate and change with the exchange rate. Includes WhatsApp group access.", "mc_pay_word": "Pay", "mc_f8": "Setting up Facebook Marketplace", "mc_f9": "Setting up WhatsApp Business", "mc_f10": "Running online marketing on Facebook & WhatsApp", "mc_new": "NEW", "mc_f7": "Managing your business with AI: reduce your workload and improve your business", "card3_desc": "Shop items we already have in stock. Retail or wholesale, we deliver across the world.", "ctn01": "J.A IMPORTATION", "ctn02": "MASTERCLASS", "ctn03": "J.A PRODUCTS", "order_whatsapp": "Order on WhatsApp", "ref_banner": "You were invited by partner {code}", "ref_strip_title": "Refer friends, earn up to {pct}%", "ref_strip_sub": "Get your personal link and earn on every J.A Products order your friends make.", "ref_strip_btn": "How it works", "ref_tag": "REFER & EARN", "ref_title": "Refer & Earn", "ref_sub": "Share J.A Products with people you know. Every time someone you referred buys, you earn {pct}% of their order ({wpct}% on wholesale orders).", "ref_s1_t": "Join", "ref_s1_d": "Message us on WhatsApp and we'll give you your personal referral code and link.", "ref_s2_t": "Share", "ref_s2_d": "Send your link to friends, family and followers -- WhatsApp status, TikTok, Facebook.", "ref_s3_t": "Earn", "ref_s3_d": "When someone orders through your link, you earn {pct}% on their delivered retail order ({wpct}% on wholesale) -- and on every order they place after that.", "ern_t": "Check my earnings", "ern_d": "Enter your referral code and the phone number you registered with.", "ern_phone_ph": "Your phone number", "ern_btn": "Check", "ern_wait": "Checking...", "ern_orders": "Paid orders counted", "ern_earned": "Total earned", "ern_paid": "Already paid to you", "ern_bal": "Balance owed to you", "ern_hello": "Hello", "ern_bad": "Code and phone number don't match. Check both and try again.", "ern_locked": "Too many attempts. Please try again in 15 minutes or message us on WhatsApp.", "ern_err": "Could not load your earnings right now. Please try again later.", "ern_off": "The earnings checker is not available yet. Message us on WhatsApp to get your balance.", "ern_paused": "Your account is currently paused.", "ern_ask": "Ask for my balance on WhatsApp", "ern_ask_msg": "Hello J.A Services, please send me my referral earnings. My code is: ", "ref_join": "Join the referral program", "ref_join_msg": "Hello J.A Services, I'd like to join the referral program. My name is: ", "ref_have_code": "Already have your code?", "ref_have_code_d": "Enter it to get your personal link, ready to share.", "ref_code_ph": "Your referral code", "ref_get_link": "Get my link", "ref_code_bad": "Enter your code (letters and numbers only, 2 to 20 characters).", "ref_copy": "Copy link", "ref_copied": "Copied!", "ref_share_wa": "Share on WhatsApp", "ref_share_msg": "Discover J.A Services -- importation, masterclass and ready-to-buy products:", "ref_rules_t": "Good to know", "ref_r1": "You earn {pct}% on J.A Products retail orders and {wpct}% on wholesale orders, once the order is delivered and paid.", "ref_r2": "Cancelled or returned orders earn no commission.", "ref_r3": "You can't earn commission on your own orders.", "ref_r4": "Your friend should order through your link (or quote your code) so we can credit you.", "delivery_note": "Delivery available across the world -- paid via MTN Mobile Money"});
+Object.assign(I18N.fr, {"tagline": "Importez intelligemment, gagnez plus", "footer_tagline": "Importez intelligemment, gagnez plus", "footer_wa": "Contacter sur WhatsApp", "trust1": "Exp\u00e9dition partout dans le monde", "trust2": "Mobile Money accept\u00e9 (MTN)", "trust3": "Support WhatsApp", "imp_general_t": "Vous ne savez pas quoi importer ? Dites-nous ce dont vous avez besoin et nous trouverons le produit et le fournisseur.", "imp_general_btn": "R\u00e9server une consultation g\u00e9n\u00e9rale", "imp_join": "Rejoindre la communaut\u00e9 WhatsApp J.A Importation", "imp_general_name": "Consultation g\u00e9n\u00e9rale d'importation", "imp_general_desc": "Dites-nous ce que vous voulez importer et nous vous aiderons \u00e0 trouver le bon produit et fournisseur.", "weight": "Poids", "prod_sub": "Articles d\u00e9j\u00e0 en stock. Choisissez d\u00e9tail ou gros, et commandez sur WhatsApp.", "prod_join": "Rejoindre la communaut\u00e9 WhatsApp J.A Products", "mc_learn_t": "Ce que vous allez apprendre", "mc_choose_plan": "Choisissez votre formule", "mc_std": "Standard", "mc_prem": "Premium", "mc_pop": "LE PLUS POPULAIRE", "mc_std_note": "Formation compl\u00e8te, tous les sujets list\u00e9s", "mc_prem_note": "Tout le Standard + une Mystery Box offerte, import\u00e9e avec le groupe pendant la formation", "mc_choose_std": "Choisir Standard", "mc_choose_prem": "Choisir Premium", "mc_usd_note": "Les montants en USD sont approximatifs et varient avec le taux de change. Inclut l\u2019acc\u00e8s au groupe WhatsApp.", "mc_pay_word": "Payer", "mc_f8": "Cr\u00e9er sa boutique Facebook Marketplace", "mc_f9": "Configurer WhatsApp Business", "mc_f10": "Faire du marketing en ligne sur Facebook et WhatsApp", "mc_new": "NOUVEAU", "mc_f7": "G\u00e9rer votre entreprise avec l'IA : r\u00e9duire votre charge de travail et l'am\u00e9liorer", "card3_desc": "Achetez des articles d\u00e9j\u00e0 en stock. Prix de d\u00e9tail ou de gros, nous livrons partout dans le monde.", "ctn01": "J.A IMPORTATION", "ctn02": "FORMATION", "ctn03": "PRODUITS J.A", "order_whatsapp": "Commander sur WhatsApp", "ref_banner": "Vous avez \u00e9t\u00e9 invit\u00e9(e) par le partenaire {code}", "ref_strip_title": "Parrainez, gagnez jusqu'\u00e0 {pct}%", "ref_strip_sub": "Obtenez votre lien personnel et gagnez sur chaque commande J.A Products de vos filleuls.", "ref_strip_btn": "Comment \u00e7a marche", "ref_tag": "PARRAINAGE", "ref_title": "Parrainage", "ref_sub": "Partagez J.A Products autour de vous. Chaque fois qu'une personne que vous avez parrain\u00e9e ach\u00e8te, vous gagnez {pct}% de sa commande ({wpct}% sur les commandes en gros).", "ref_s1_t": "Rejoignez", "ref_s1_d": "\u00c9crivez-nous sur WhatsApp et nous vous remettrons votre code et votre lien de parrainage personnels.", "ref_s2_t": "Partagez", "ref_s2_d": "Envoyez votre lien \u00e0 vos amis, votre famille et vos abonn\u00e9s -- statut WhatsApp, TikTok, Facebook.", "ref_s3_t": "Gagnez", "ref_s3_d": "Quand quelqu'un commande via votre lien, vous gagnez {pct}% sur sa commande livr\u00e9e au d\u00e9tail ({wpct}% en gros) -- et sur chacune de ses commandes suivantes.", "ern_t": "Voir mes gains", "ern_d": "Entrez votre code de parrainage et le num\u00e9ro de t\u00e9l\u00e9phone avec lequel vous \u00eates inscrit.", "ern_phone_ph": "Votre num\u00e9ro de t\u00e9l\u00e9phone", "ern_btn": "V\u00e9rifier", "ern_wait": "V\u00e9rification...", "ern_orders": "Commandes pay\u00e9es compt\u00e9es", "ern_earned": "Total gagn\u00e9", "ern_paid": "D\u00e9j\u00e0 vers\u00e9", "ern_bal": "Solde qui vous est d\u00fb", "ern_hello": "Bonjour", "ern_bad": "Le code et le num\u00e9ro ne correspondent pas. V\u00e9rifiez et r\u00e9essayez.", "ern_locked": "Trop de tentatives. R\u00e9essayez dans 15 minutes ou \u00e9crivez-nous sur WhatsApp.", "ern_err": "Impossible de charger vos gains pour le moment. R\u00e9essayez plus tard.", "ern_off": "La v\u00e9rification des gains n'est pas encore disponible. \u00c9crivez-nous sur WhatsApp pour conna\u00eetre votre solde.", "ern_paused": "Votre compte est actuellement suspendu.", "ern_ask": "Demander mon solde sur WhatsApp", "ern_ask_msg": "Bonjour J.A Services, merci de m'envoyer mes gains de parrainage. Mon code est : ", "ref_join": "Rejoindre le programme de parrainage", "ref_join_msg": "Bonjour J.A Services, je souhaite rejoindre le programme de parrainage. Je m'appelle : ", "ref_have_code": "Vous avez d\u00e9j\u00e0 votre code ?", "ref_have_code_d": "Saisissez-le pour obtenir votre lien personnel, pr\u00eat \u00e0 partager.", "ref_code_ph": "Votre code de parrainage", "ref_get_link": "Obtenir mon lien", "ref_code_bad": "Saisissez votre code (lettres et chiffres uniquement, 2 \u00e0 20 caract\u00e8res).", "ref_copy": "Copier le lien", "ref_copied": "Copi\u00e9 !", "ref_share_wa": "Partager sur WhatsApp", "ref_share_msg": "D\u00e9couvrez J.A Services -- importation, formation et produits pr\u00eats \u00e0 l'achat :", "ref_rules_t": "Bon \u00e0 savoir", "ref_r1": "Vous gagnez {pct}% sur les commandes J.A Products au d\u00e9tail et {wpct}% sur celles en gros, une fois la commande livr\u00e9e et pay\u00e9e.", "ref_r2": "Les commandes annul\u00e9es ou retourn\u00e9es ne donnent droit \u00e0 aucune commission.", "ref_r3": "Vous ne pouvez pas gagner de commission sur vos propres commandes.", "ref_r4": "Votre ami doit commander via votre lien (ou donner votre code) pour que nous puissions vous le cr\u00e9diter.", "delivery_note": "Livraison disponible partout dans le monde -- paiement par MTN Mobile Money"});
+
 let currentLang = "en";
 
 function toggleLangMenu(){
@@ -110,6 +114,7 @@ function setLang(lang){
   applyTranslations();
   renderImportation();
   renderReadyProducts();
+  renderReferral();
   if(!document.getElementById("view-admin").classList.contains("hidden")) renderAdminTable();
   document.documentElement.lang = lang;
 }
@@ -566,10 +571,10 @@ const SAMPLE_PRODUCTS = {
   {id:"MIC-U362",name:{en:"Wireless Handheld Microphone Dual (Fixed Frequency)",fr:"Microphone sans fil \u00e0 main Double (Fr\u00e9quence fixe)"},desc:{en:"2x handheld mics, fixed frequency, UHF 600-790MHz, 30m range, half-metal body.",fr:"2 micros \u00e0 main, fr\u00e9quence fixe, UHF 600-790MHz, port\u00e9e 30m, corps semi-m\u00e9tallique."},images:["MIC-U362.jpg"],cost:"\u00a5110 (factory price)",moq:"Contact supplier"},
   {id:"MIC-U392",name:{en:"Wireless Handheld Microphone Dual (Fixed Frequency)",fr:"Microphone sans fil \u00e0 main Double (Fr\u00e9quence fixe)"},desc:{en:"2x handheld mics, fixed frequency, UHF 600-790MHz, 30m range, half-metal body.",fr:"2 micros \u00e0 main, fr\u00e9quence fixe, UHF 600-790MHz, port\u00e9e 30m, corps semi-m\u00e9tallique."},images:["MIC-U392.jpg"],cost:"\u00a5115 (factory price)",moq:"Contact supplier"},],
   HMK:[
-    {id:"IMP-16",name:{en:"Electric Lunch Box",fr:"Boîte à Déjeuner Électrique"},desc:{en:"Portable electric heated lunch box. Multiple sizes and colours available, works at home or in the car.",fr:"Boîte à déjeuner électrique portable et chauffante. Plusieurs tailles et couleurs disponibles, utilisable à la maison ou en voiture."},images:["images/IMP-16_a.jpg","images/IMP-16_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-17",name:{en:"Electric Egg Cooker / Steamer",fr:"Cuiseur à Œufs / Vapeur Électrique"},desc:{en:"Electric egg cooker and steamer, available in several capacities from single to double layer.",fr:"Cuiseur à œufs et vapeur électrique, disponible en plusieurs capacités, simple ou double niveau."},images:["images/IMP-17_a.jpg","images/IMP-17_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-18",name:{en:"Electric Stew Pot & Blender",fr:"Mijoteuse Électrique & Mixeur"},desc:{en:"Compact electric stew pot with glass lid, plus a portable rechargeable blender cup.",fr:"Mijoteuse électrique compacte avec couvercle en verre, et mixeur portable rechargeable."},images:["images/IMP-18_a.jpg","images/IMP-18_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-19",name:{en:"Heated Lunch Mat & Bag",fr:"Set de Table & Sac Chauffant"},desc:{en:"Heated placemat and insulated heated lunch bag, keeps food warm while eating or travelling.",fr:"Set de table chauffant et sac isotherme chauffant, garde les repas au chaud à table ou en déplacement."},images:["images/IMP-19_a.jpg","images/IMP-19_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-16",name:{en:"Electric Lunch Box",fr:"Boîte à Déjeuner Électrique"},desc:{en:"Portable electric heated lunch box. Multiple sizes and colours available, works at home or in the car.",fr:"Boîte à déjeuner électrique portable et chauffante. Plusieurs tailles et couleurs disponibles, utilisable à la maison ou en voiture."},images:["/images/clean/H-DFH001.jpg","/images/clean/H-DFHC21.jpg","/images/clean/H-DFHC26.jpg","/images/clean/H-DFHC25.jpg","/images/clean/H-DFHC30.jpg","/images/clean/H-DFHC31.jpg","/images/clean/H-DFHC17.jpg","/images/clean/H-DFHC19.jpg","/images/clean/H-DFHC03.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-17",name:{en:"Electric Egg Cooker / Steamer",fr:"Cuiseur à Œufs / Vapeur Électrique"},desc:{en:"Electric egg cooker and steamer, available in several capacities from single to double layer.",fr:"Cuiseur à œufs et vapeur électrique, disponible en plusieurs capacités, simple ou double niveau."},images:["/images/clean/H-ZDQFX01.jpg","/images/clean/H-ZDQFX04.jpg","/images/clean/H-ZDQ001.jpg","/images/clean/H-ZDQ002.jpg","/images/clean/H-ZDQ003.jpg","/images/clean/H-ZDQ004.jpg","/images/clean/H-DJG001.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-18",name:{en:"Electric Stew Pot & Blender",fr:"Mijoteuse Électrique & Mixeur"},desc:{en:"Compact electric stew pot with glass lid, plus a portable rechargeable blender cup.",fr:"Mijoteuse électrique compacte avec couvercle en verre, et mixeur portable rechargeable."},images:["/images/clean/H-DFG001.jpg","/images/clean/H-DJJ001.jpg","/images/clean/H-DDZ001.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-19",name:{en:"Heated Lunch Mat & Bag",fr:"Set de Table & Sac Chauffant"},desc:{en:"Heated placemat and insulated heated lunch bag, keeps food warm while eating or travelling.",fr:"Set de table chauffant et sac isotherme chauffant, garde les repas au chaud à table ou en déplacement."},images:["/images/clean/H-JRCD001.jpg","/images/clean/H-JRB001.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
   ],
 BTY:[{id:"TEA-01",name:{en:"Organic Mushroom Coffee (180g)",fr:"Caf\u00e9 aux champignons bio (180g)"},desc:{en:"Enhances focus and clarity, boosts energy and vitality, supports immune health.",fr:"Am\u00e9liore la concentration, augmente l'\u00e9nergie et la vitalit\u00e9."},images:["TEA-01.jpg"],cost:"$2.6-$3.4 (factory price)",moq:"Contact supplier"},
   {id:"TEA-02",name:{en:"Organic Mushroom Coffee (180g) - Pack",fr:"Caf\u00e9 aux champignons bio (180g) - Lot"},desc:{en:"Enhances focus and clarity, boosts energy and vitality, supports immune health.",fr:"Am\u00e9liore la concentration, augmente l'\u00e9nergie et la vitalit\u00e9."},images:["TEA-02.jpg"],cost:"$2.6-$3.4 (factory price)",moq:"Contact supplier"},
@@ -681,25 +686,25 @@ BTY:[{id:"TEA-01",name:{en:"Organic Mushroom Coffee (180g)",fr:"Caf\u00e9 aux ch
   {id:"HERB-36",name:{en:"Shuya Anion Sanitary Napkin (Night Used)",fr:"Serviette hygi\u00e9nique Shuya Anion (Usage de nuit)"},desc:{en:"Active oxygen and anion, far-infrared sanitary napkin.",fr:"Oxyg\u00e8ne actif et anions, serviette hygi\u00e9nique infrarouge lointain."},images:["HERB-36FIX.jpg"],cost:"$1.2-$1.65 (factory price)",moq:"Contact supplier"},
   {id:"HERB-37",name:{en:"Shuya Anion Panty Liner",fr:"Protege-slip Shuya Anion"},desc:{en:"Active oxygen and anion, far-infrared panty liner.",fr:"Oxyg\u00e8ne actif et anions, protege-slip infrarouge lointain."},images:["HERB-37FIX.jpg"],cost:"$1.2-$1.65 (factory price)",moq:"Contact supplier"},
   {id:"HERB-38",name:{en:"Detox Foot Patches (10pcs/box)",fr:"Patchs de d\u00e9toxification pour pieds (10pcs/bo\u00eete)"},desc:{en:"Dispels toxins, relaxes muscles, replenishes vital essence.",fr:"Dissipe les toxines, d\u00e9tend les muscles, reconstitue l'\u00e9nergie vitale."},images:["HERB-38FIX.jpg"],cost:"$0.99-$1.2 (factory price)",moq:"Contact supplier"},
-    {id:"IMP-01",name:{en:"Detox Foot Patches",fr:"Patchs Détox pour les Pieds"},desc:{en:"Herbal patches worn on the feet overnight. Said to help remove dampness, relieve stress, and reduce odour. Several brands and packaging styles available.",fr:"Patchs à base de plantes portés sur les pieds la nuit. Aideraient à éliminer l'humidité, réduire le stress et les odeurs. Plusieurs marques et emballages disponibles."},images:["images/IMP-01_a.jpg","images/IMP-01_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-03",name:{en:"Warm Therapy Patches",fr:"Patchs Chauffants Thérapeutiques"},desc:{en:"Self-heating patches for pain relief and warmth. Available for neck, knee, waist, foot, and general joint use. Heat lasts up to 6 hours.",fr:"Patchs auto-chauffants pour soulager la douleur et réchauffer. Disponibles pour le cou, le genou, la taille, le pied et les articulations. Chaleur jusqu'à 6 heures."},images:["images/IMP-03_a.jpg","images/IMP-03_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-04",name:{en:"Menstrual Cramp Warm Patch",fr:"Patch Chauffant Anti-Crampes Menstruelles"},desc:{en:"Self-heating patch worn on the belly or waist to relieve menstrual pain and cramping.",fr:"Patch auto-chauffant porté sur le ventre ou la taille pour soulager les douleurs et crampes menstruelles."},images:["images/IMP-04_a.jpg","images/IMP-04_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-05",name:{en:"Mugwort Heat Patch",fr:"Patch Chauffant à l'Armoise"},desc:{en:"Traditional mugwort (moxa) heat therapy patch for pain relief and improved circulation.",fr:"Patch thermique traditionnel à l'armoise (moxa) pour soulager la douleur et améliorer la circulation."},images:["images/IMP-05_a.jpg","images/IMP-05_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-06",name:{en:"Steam Eye Mask",fr:"Masque Yeux Vapeur"},desc:{en:"Warm steam eye mask for relaxing tired eyes. Releases gentle steam for 30+ minutes.",fr:"Masque vapeur chaud pour détendre les yeux fatigués. Diffuse une vapeur douce pendant plus de 30 minutes."},images:["images/IMP-06_a.jpg","images/IMP-06_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-07",name:{en:"Eyelash Pads",fr:"Coussinets pour Extensions de Cils"},desc:{en:"Under-eye gel pads used during eyelash extension applications. Also helps reduce puffiness.",fr:"Coussinets en gel sous les yeux utilisés lors de la pose d'extensions de cils. Aide aussi à réduire les poches."},images:["images/IMP-07_a.jpg","images/IMP-07_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-08",name:{en:"Anti-Snoring Nose Clip",fr:"Pince Nasale Anti-Ronflement"},desc:{en:"Drug-free nose clip and strips designed to reduce snoring and improve nighttime breathing.",fr:"Pince nasale et bandes sans médicament conçues pour réduire les ronflements et améliorer la respiration nocturne."},images:["images/IMP-08_a.jpg","images/IMP-08_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-09",name:{en:"Pain Relief Patch",fr:"Patch Anti-Douleur"},desc:{en:"Herbal patch for back and joint pain relief, stays effective for up to 8 hours.",fr:"Patch à base de plantes pour soulager le dos et les articulations, efficace jusqu'à 8 heures."},images:["images/IMP-09_a.jpg","images/IMP-09_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-10",name:{en:"Sweat Pads (Underarm / Hat / Collar)",fr:"Protège-Sueur (Aisselles / Casquette / Col)"},desc:{en:"Absorbent, discreet sweat pads for underarms, hats, and shirt collars to stay dry and keep clothes clean.",fr:"Protège-sueur absorbants et discrets pour aisselles, casquettes et cols de chemise, pour rester au sec et garder les vêtements propres."},images:["images/IMP-10_a.jpg","images/IMP-10_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-11",name:{en:"Fever Cooling Gel Patch",fr:"Patch Gel Rafraîchissant Fièvre"},desc:{en:"Cooling gel patch for fever relief and refreshment, cooling effect lasts up to 8 hours.",fr:"Patch en gel rafraîchissant pour soulager la fièvre, effet rafraîchissant jusqu'à 8 heures."},images:["images/IMP-11_a.jpg","images/IMP-11_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-12",name:{en:"Acne Pimple Patch",fr:"Patch Anti-Boutons"},desc:{en:"Medical-grade hydrocolloid patches for acne spots, available in 3 sizes.",fr:"Patchs hydrocolloïdes de qualité médicale pour boutons d'acné, disponibles en 3 tailles."},images:["images/IMP-12_a.jpg","images/IMP-12_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-13",name:{en:"Forehead Anti-Wrinkle Patch",fr:"Patch Anti-Rides Front"},desc:{en:"Hydrating patch for the forehead, designed to smooth skin and reduce fine lines.",fr:"Patch hydratant pour le front, conçu pour lisser la peau et réduire les ridules."},images:["images/IMP-13_a.jpg","images/IMP-13_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
-    {id:"IMP-14",name:{en:"Hand & Foot Warmers",fr:"Chauffe-Mains et Chauffe-Pieds"},desc:{en:"Self-heating warmer packs for hands and feet, ideal for cold weather and outdoor use.",fr:"Sachets auto-chauffants pour les mains et les pieds, idéal par temps froid et en extérieur."},images:["images/IMP-14_a.jpg","images/IMP-14_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-01",name:{en:"Detox Foot Patches",fr:"Patchs Détox pour les Pieds"},desc:{en:"Herbal patches worn on the feet overnight. Said to help remove dampness, relieve stress, and reduce odour. Several brands and packaging styles available.",fr:"Patchs à base de plantes portés sur les pieds la nuit. Aideraient à éliminer l'humidité, réduire le stress et les odeurs. Plusieurs marques et emballages disponibles."},images:["/images/clean/P01.jpg","/images/clean/P02.jpg","/images/clean/P03.jpg","/images/clean/P04.jpg","/images/clean/P05.jpg","/images/clean/P06.jpg","/images/clean/P07.jpg","/images/clean/P08.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-03",name:{en:"Warm Therapy Patches",fr:"Patchs Chauffants Thérapeutiques"},desc:{en:"Self-heating patches for pain relief and warmth. Available for neck, knee, waist, foot, and general joint use. Heat lasts up to 6 hours.",fr:"Patchs auto-chauffants pour soulager la douleur et réchauffer. Disponibles pour le cou, le genou, la taille, le pied et les articulations. Chaleur jusqu'à 6 heures."},images:["/images/clean/P09.jpg","/images/clean/P10.jpg","/images/clean/P11.jpg","/images/clean/P12.jpg","/images/clean/P13.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-04",name:{en:"Menstrual Cramp Warm Patch",fr:"Patch Chauffant Anti-Crampes Menstruelles"},desc:{en:"Self-heating patch worn on the belly or waist to relieve menstrual pain and cramping.",fr:"Patch auto-chauffant porté sur le ventre ou la taille pour soulager les douleurs et crampes menstruelles."},images:["/images/clean/P14.jpg","/images/clean/L14.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-05",name:{en:"Mugwort Heat Patch",fr:"Patch Chauffant à l'Armoise"},desc:{en:"Traditional mugwort (moxa) heat therapy patch for pain relief and improved circulation.",fr:"Patch thermique traditionnel à l'armoise (moxa) pour soulager la douleur et améliorer la circulation."},images:["/images/clean/P18.jpg","/images/clean/L18.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-06",name:{en:"Steam Eye Mask",fr:"Masque Yeux Vapeur"},desc:{en:"Warm steam eye mask for relaxing tired eyes. Releases gentle steam for 30+ minutes.",fr:"Masque vapeur chaud pour détendre les yeux fatigués. Diffuse une vapeur douce pendant plus de 30 minutes."},images:["/images/clean/P19.jpg","/images/clean/L19.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-07",name:{en:"Eyelash Pads",fr:"Coussinets pour Extensions de Cils"},desc:{en:"Under-eye gel pads used during eyelash extension applications. Also helps reduce puffiness.",fr:"Coussinets en gel sous les yeux utilisés lors de la pose d'extensions de cils. Aide aussi à réduire les poches."},images:["/images/clean/P22.jpg","/images/clean/L22.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-08",name:{en:"Anti-Snoring Nose Clip",fr:"Pince Nasale Anti-Ronflement"},desc:{en:"Drug-free nose clip and strips designed to reduce snoring and improve nighttime breathing.",fr:"Pince nasale et bandes sans médicament conçues pour réduire les ronflements et améliorer la respiration nocturne."},images:["/images/clean/P23.jpg","/images/clean/L23.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-09",name:{en:"Pain Relief Patch",fr:"Patch Anti-Douleur"},desc:{en:"Herbal patch for back and joint pain relief, stays effective for up to 8 hours.",fr:"Patch à base de plantes pour soulager le dos et les articulations, efficace jusqu'à 8 heures."},images:["/images/clean/P24.jpg","/images/clean/L24.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-10",name:{en:"Sweat Pads (Underarm / Hat / Collar)",fr:"Protège-Sueur (Aisselles / Casquette / Col)"},desc:{en:"Absorbent, discreet sweat pads for underarms, hats, and shirt collars to stay dry and keep clothes clean.",fr:"Protège-sueur absorbants et discrets pour aisselles, casquettes et cols de chemise, pour rester au sec et garder les vêtements propres."},images:["/images/clean/P25.jpg","/images/clean/P26.jpg","/images/clean/P27.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-11",name:{en:"Fever Cooling Gel Patch",fr:"Patch Gel Rafraîchissant Fièvre"},desc:{en:"Cooling gel patch for fever relief and refreshment, cooling effect lasts up to 8 hours.",fr:"Patch en gel rafraîchissant pour soulager la fièvre, effet rafraîchissant jusqu'à 8 heures."},images:["/images/clean/P29.jpg","/images/clean/L29.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-12",name:{en:"Acne Pimple Patch",fr:"Patch Anti-Boutons"},desc:{en:"Medical-grade hydrocolloid patches for acne spots, available in 3 sizes.",fr:"Patchs hydrocolloïdes de qualité médicale pour boutons d'acné, disponibles en 3 tailles."},images:["/images/clean/P30.jpg","/images/clean/L30.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-13",name:{en:"Forehead Anti-Wrinkle Patch",fr:"Patch Anti-Rides Front"},desc:{en:"Hydrating patch for the forehead, designed to smooth skin and reduce fine lines.",fr:"Patch hydratant pour le front, conçu pour lisser la peau et réduire les ridules."},images:["/images/clean/P31.jpg","/images/clean/L31.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-14",name:{en:"Hand & Foot Warmers",fr:"Chauffe-Mains et Chauffe-Pieds"},desc:{en:"Self-heating warmer packs for hands and feet, ideal for cold weather and outdoor use.",fr:"Sachets auto-chauffants pour les mains et les pieds, idéal par temps froid et en extérieur."},images:["/images/clean/P15.jpg","/images/clean/P16.jpg","/images/clean/P17.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
   ],
   AUT:[],
   FUR:[],
   SPT:[],
   BBK:[
-    {id:"IMP-15",name:{en:"Disposable Baby Bib",fr:"Bavoir Jetable pour Bébé"},desc:{en:"Soft, disposable baby bib with a built-in pocket to catch spills, keeps baby's clothes clean.",fr:"Bavoir jetable et doux pour bébé, avec poche intégrée pour récupérer les éclaboussures et garder les vêtements propres."},images:["images/IMP-15_a.jpg","images/IMP-15_b.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
+    {id:"IMP-15",name:{en:"Disposable Baby Bib",fr:"Bavoir Jetable pour Bébé"},desc:{en:"Soft, disposable baby bib with a built-in pocket to catch spills, keeps baby's clothes clean.",fr:"Bavoir jetable et doux pour bébé, avec poche intégrée pour récupérer les éclaboussures et garder les vêtements propres."},images:["/images/clean/P28.jpg","/images/clean/L28.jpg"],cost:"Contact supplier",moq:"Contact supplier"},
   ],
   IND:[],
   JWL:[
@@ -882,7 +887,7 @@ function sliderTouchEnd(e, prodId){
 function t(key){ return I18N[currentLang][key] || key; }
 
 function setView(v){
-  ["home","importation","masterclass","products","admin"].forEach(id=>{
+  ["home","importation","masterclass","products","refer","admin"].forEach(id=>{
     document.getElementById("view-"+id).classList.toggle("hidden", id!==v);
   });
   document.querySelectorAll(".bottombar button").forEach(b=>{
@@ -890,6 +895,7 @@ function setView(v){
   });
   if(v==="importation") renderImportation();
   if(v==="products"){ renderReadyProducts(); renderNewArrivals(); }
+  if(v==="refer") renderReferral();
   if(v==="admin") renderAdminTable();
   window.scrollTo(0,0);
   window.dispatchEvent(new CustomEvent("ja:view-changed", { detail: { view: v } }));
@@ -1151,7 +1157,7 @@ function renderImportation(){
     const countTxt = n > 0 ? `${n} ${t("items_suffix")}` : (currentLang==="fr" ? "Bient\u00f4t disponible" : "Coming soon");
     return `
     <button class="cat-card" onclick="openCategory('${c.code}')">
-      <div class="cat-emoji">${c.icon}</div>
+      <div class="cat-ico"><svg viewBox="0 0 24 24" aria-hidden="true">${CAT_ICONS[c.code]||""}</svg></div>
       <div class="cat-name">${L.name}</div>
       <div class="cat-blurb">${L.blurb}</div>
       <div class="cat-count">${countTxt}</div>
@@ -1262,6 +1268,7 @@ function renderImportState(){
   const crumbBase = $("importCrumbBase"), crumbCat = $("importCrumbCat"), crumbName = $("importCrumbCatName");
   [catGrid, ps, sr, subGrid, list, more, empty].forEach(el=>el.classList.add("hidden"));
   const fr = currentLang==="fr";
+  const _lnk = document.getElementById("importCrumbLink"); if(_lnk) _lnk.classList.toggle("hidden", importQuery.length>=2 || !activeCat);
 
   if(importQuery.length >= 2){
     $("importTitle").textContent = fr ? "R\u00e9sultats de recherche" : "Search results";
@@ -1393,7 +1400,7 @@ async function orderNewArrival(id){
   if(!(await requireAuth())) return;
   const p = newArrivals.find(x => x.id === id);
   if(!p) return;
-  const message = `Hi J.A Services, I'd like to order: ${p.name} -- ${fmt(p.price_xaf)}. Please confirm availability and payment details.`;
+  const message = `Hi J.A Services, I'd like to order: ${p.name} -- ${fmt(p.price_xaf)}. Please confirm availability and payment details.${currentRef() ? "\n\nRef: " + currentRef() : ""}`;
   await saveRequest("product_order", p.name, p.price_xaf);
   window.open(waLink(message), "_blank");
 }
@@ -1479,7 +1486,7 @@ function renderCart(){
   document.getElementById("cartTotalAmount").textContent = fmt(total);
 
   const modeLabel = priceMode === "retail" ? "Retail" : "Wholesale";
-  const message = `Hi J.A Services, I've paid for the following order (${modeLabel} pricing):\n\n${lines.join("\n")}\n\nTotal: ${fmt(total)}\n\nHere is my payment proof. Please confirm and arrange delivery.`;
+  const message = `Hi J.A Services, I've paid for the following order (${modeLabel} pricing):\n\n${lines.join("\n")}\n\nTotal: ${fmt(total)}\n\nHere is my payment proof. Please confirm and arrange delivery.${currentRef() ? "\n\nRef: " + currentRef() : ""}`;
   checkoutBtn.href = waLink(message);
   window.cartCheckoutSummary = lines.join(", ");
   window.cartCheckoutTotal = total;
@@ -1517,12 +1524,13 @@ function handleCheckoutClick(event){
 async function selectTier(tier){
   if(!(await requireAuth())) return;
   mcSelectedTier = tier;
-  const label = tier === "premium" ? "Pay 25,000 FCFA ($45)" : "Pay 20,000 FCFA ($35)";
+  const label = tier === "premium" ? "Pay 25,000 FCFA ($45)" : "Pay 15,000 FCFA ($27)";
   document.getElementById("payBtn").textContent = label;
   mcStep("pay");
 }
 async function saveRequest(type, summary, amountXaf){
   try{
+    const _r = (typeof currentRef === "function") ? currentRef() : ""; if(_r) summary = summary + " [Ref: " + _r + "]";
     await fetch("/api/purchase-requests", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
@@ -1537,8 +1545,8 @@ async function mcStep(step){
   document.getElementById("mcStepPay").classList.toggle("hidden", step!=="pay");
   document.getElementById("mcStepDone").classList.toggle("hidden", step!=="done");
   if(step === "done"){
-    const tierLabel = mcSelectedTier === "premium" ? "Premium (25,000 FCFA)" : "Standard (20,000 FCFA)";
-    const amount = mcSelectedTier === "premium" ? 25000 : 20000;
+    const tierLabel = mcSelectedTier === "premium" ? "Premium (25,000 FCFA)" : "Standard (15,000 FCFA)";
+    const amount = mcSelectedTier === "premium" ? 25000 : 15000;
     await saveRequest("masterclass", `Masterclass -- ${tierLabel}`, amount);
     document.getElementById("mcWaProofBtn").href = waLink(`Hi J.A Services, I just paid for the ${tierLabel} Masterclass. Here is my payment proof:`);
   }
@@ -1609,9 +1617,178 @@ function submitBooking(){
   });
 }
 
+
+/* ===== Referral system (5% retail / 2% wholesale) ===== */
+const JA_WHATSAPP = "237670303644";  // business WhatsApp, international format, digits only
+const REFERRAL_PERCENT = 5;           // retail rate shown on the Refer & Earn page -- keep equal to the "Product" rate in the tracking sheet
+const REFERRAL_PERCENT_WHOLESALE = 2; // wholesale rate -- keep equal to the "Wholesale" rate in the tracking sheet
+const EARNINGS_URL = "";   // TODO: paste the Google Apps Script Web app URL here (see JA_Earnings_Script.gs). Blank = page shows "contact us on WhatsApp".
+const REF_TTL_DAYS = 30;       // a visitor stays linked to the first referral link they used for this long
+const REF_KEY = "ja_ref";
+
+function tp(key){ return t(key).replace(/\{pct\}/g, REFERRAL_PERCENT).replace(/\{wpct\}/g, REFERRAL_PERCENT_WHOLESALE); }
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+/* ================= REFERRALS ================= */
+let refMemory = null;   // fallback when the browser blocks storage
+let refMyCode = "";
+
+function cleanRefCode(s){ s = (s||"").trim().toUpperCase(); return /^[A-Z0-9_-]{2,20}$/.test(s) ? s : ""; }
+function refStoreGet(){
+  try { const v = localStorage.getItem(REF_KEY); if(v) return JSON.parse(v); } catch(e){}
+  return refMemory;
+}
+function refStoreSet(o){
+  refMemory = o;
+  try { localStorage.setItem(REF_KEY, JSON.stringify(o)); } catch(e){}
+}
+function currentRef(){
+  const cur = refStoreGet();
+  return (cur && cur.code && (Date.now() - cur.ts) < REF_TTL_DAYS*86400000) ? cur.code : "";
+}
+function captureRef(){
+  let urlCode = "";
+  try { urlCode = cleanRefCode(new URLSearchParams(location.search).get("ref")); } catch(e){}
+  if(currentRef()) return;                 // first referral link wins while it is still valid
+  if(urlCode) refStoreSet({code:urlCode, ts:Date.now()});
+}
+
+
+
+
+function joinReferral(){ window.open(waLink(t("ref_join_msg")), "_blank", "noopener"); }
+
+function buildMyLink(){
+  const inp = document.getElementById("refCodeInput");
+  const out = document.getElementById("refLinkOut");
+  const code = cleanRefCode(inp.value);
+  if(!code){ refMyCode = ""; out.innerHTML = `<p class="ref-error">${t("ref_code_bad")}</p>`; return; }
+  refMyCode = code; inp.value = code;
+  const link = siteBase() + "?ref=" + code;
+  out.innerHTML = `
+    <div class="ref-link-box" id="refLinkText">${esc(link)}</div>
+    <div class="ref-row">
+      <button class="btn-gold" onclick="copyMyLink(this)">${t("ref_copy")}</button>
+      <a class="btn-outline ref-a" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t("ref_share_msg") + " " + link)}">${t("ref_share_wa")}</a>
+    </div>`;
+}
+function copyMyLink(btn){
+  const text = document.getElementById("refLinkText").textContent;
+  const ok = () => { const old = btn.textContent; btn.textContent = t("ref_copied"); setTimeout(() => { btn.textContent = old; }, 1800); };
+  const fallback = () => {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); ok(); } catch(e){}
+    document.body.removeChild(ta);
+  };
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(ok).catch(fallback); } else { fallback(); }
+}
+
+function renderReferral(){
+  const ref = currentRef();
+  const banner = document.getElementById("refBanner");
+  if(ref){ banner.textContent = t("ref_banner").replace("{code}", ref); banner.classList.remove("hidden"); }
+  else { banner.classList.add("hidden"); }
+
+  const stripHtml = `
+    <div class="ref-strip-head"><svg class="ref-strip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+    <div class="ref-strip-text"><strong>${tp("ref_strip_title").replace(/(\d+%)/, '<span class="ref-pct">$1</span>')}</strong><span>${tp("ref_strip_sub")}</span></div></div>
+    <button class="btn-gold" onclick="setView('refer')">${t("ref_strip_btn")}</button>`;
+  document.getElementById("refStrip").innerHTML = stripHtml;
+  const rs2 = document.getElementById("refStrip2"); if(rs2) rs2.innerHTML = stripHtml;
+  document.getElementById("referCrumb").textContent = t("ref_title");
+
+  const REF_ICO = {"1": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>", "2": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"m8.59 13.51 6.83 3.98\"/><path d=\"m15.41 6.51-6.82 3.98\"/></svg>", "3": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/></svg>"};
+  const step = (n) => `<div class="ref-step"><div class="ref-step-top"><b><span class="ref-num">${n}</span>${t("ref_s"+n+"_t")}</b>${REF_ICO[n]}</div><p>${tp("ref_s"+n+"_d")}</p></div>`;
+  document.getElementById("referContent").innerHTML = `
+    <div class="tag">${t("ref_tag")}</div>
+    <h2>${t("ref_title")}</h2>
+    <p class="sub" style="margin-bottom:24px;">${tp("ref_sub")}</p>
+    <div class="ref-steps">${step(1)}${step(2)}${step(3)}</div>
+    <button class="btn-gold ref-join-btn" onclick="joinReferral()"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.51 2 2.04 6.48 2.04 12c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35c1.47.8 3.13 1.22 4.88 1.22 5.52 0 9.99-4.48 9.99-10S17.55 2 12.03 2zm5.82 14.2c-.25.7-1.45 1.34-2 1.4-.52.06-1.17.09-1.89-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.12s.78-2.21 1.05-2.51c.28-.3.6-.38.8-.38h.58c.19 0 .43-.07.67.51.25.6.84 2.07.91 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.13.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg>${t("ref_join")}</button>
+    <div class="ref-two">
+    <div class="info-box">
+      <h3 class="ref-h3">${t("ref_have_code")}</h3>
+      <p class="ref-small">${t("ref_have_code_d")}</p>
+      <div class="ref-row ref-row-code">
+        <input id="refCodeInput" value="${esc(refMyCode)}" placeholder="${esc(t("ref_code_ph"))}" maxlength="20" autocapitalize="characters" autocomplete="off">
+        <button class="btn-gold" onclick="buildMyLink()">${t("ref_get_link")}</button>
+      </div>
+      <div id="refLinkOut"></div>
+    </div>
+    <div class="info-box">
+      <h3 class="ref-h3">${t("ern_t")}</h3>
+      <p class="ref-small">${t("ern_d")}</p>
+      <div class="ref-row">
+        <input id="ernCode" value="${esc(refMyCode)}" placeholder="${esc(t("ref_code_ph"))}" maxlength="20" autocapitalize="characters" autocomplete="off">
+        <input id="ernPhone" placeholder="${esc(t("ern_phone_ph"))}" maxlength="20" inputmode="tel" autocomplete="off">
+        <button class="btn-gold" onclick="checkEarnings(this)">${t("ern_btn")}</button>
+      </div>
+      <div id="ernOut"></div>
+    </div>
+    </div>
+    <div class="info-box ref-rules-box">
+      <h3 class="ref-h3">${t("ref_rules_t")}</h3>
+      <ul class="ref-rules">${["ref_r1","ref_r2","ref_r3","ref_r4"].map(k => `<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>${tp(k)}</span></li>`).join("")}</ul>
+    </div>`;
+  if(refMyCode) buildMyLink();
+}
+
+async function checkEarnings(btn){
+  const out = document.getElementById("ernOut");
+  const code = cleanRefCode(document.getElementById("ernCode").value);
+  const phone = document.getElementById("ernPhone").value.replace(/\D/g,"");
+  const msg = (k,cls) => { out.innerHTML = `<p class="${cls||"ref-error"}">${t(k)}</p>`; };
+  if(!code || phone.length < 8){ msg("ern_bad"); return; }
+  if(!EARNINGS_URL){
+    out.innerHTML = `<p class="ref-small">${t("ern_off")}</p><a class="btn-gold ref-a" target="_blank" rel="noopener" href="${waLink(t("ern_ask_msg")+code)}">${t("ern_ask")}</a>`;
+    return;
+  }
+  btn.disabled = true; const old = btn.textContent; btn.textContent = t("ern_wait");
+  try{
+    const res = await fetch(EARNINGS_URL + "?code=" + encodeURIComponent(code) + "&phone=" + encodeURIComponent(phone));
+    const d = await res.json();
+    if(d.ok){
+      const row = (k,v) => `<div class="ern-row"><span>${t(k)}</span><b>${v}</b></div>`;
+      out.innerHTML = `<p class="ref-small" style="margin-top:12px;">${t("ern_hello")} ${esc(d.name)}</p>
+        <div class="ern-box">${row("ern_orders", d.orders)}${row("ern_earned", fmt(d.earned))}${row("ern_paid", fmt(d.paid))}${row("ern_bal", fmt(d.balance))}</div>
+        ${d.status==="Paused" ? `<p class="ref-error">${t("ern_paused")}</p>` : ""}`;
+    } else msg(d.error==="locked" ? "ern_locked" : "ern_bad");
+  }catch(e){ msg("ern_err"); }
+  btn.disabled = false; btn.textContent = old;
+}
+
+const CAT_ICONS = {"FSH": "<path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z\"/>", "ELC": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M12 18h.01\"/>", "HMK": "<path d=\"M2 12h20\"/><path d=\"M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"m4 8 16-4\"/><path d=\"m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8\"/>", "BTY": "<path d=\"m12 3-1.9 5.8a2 2 0 0 1-1.29 1.29L3 12l5.8 1.9a2 2 0 0 1 1.29 1.29L12 21l1.9-5.8a2 2 0 0 1 1.29-1.29L21 12l-5.8-1.9a2 2 0 0 1-1.29-1.29Z\"/>", "AUT": "<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\"/><circle cx=\"7\" cy=\"17\" r=\"2\"/><path d=\"M9 17h6\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/>", "FUR": "<path d=\"M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3\"/><path d=\"M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z\"/><path d=\"M4 18v2\"/><path d=\"M20 18v2\"/>", "SPT": "<path d=\"M6.5 6.5v11\"/><path d=\"M17.5 6.5v11\"/><path d=\"M3 9v6\"/><path d=\"M21 9v6\"/><path d=\"M6.5 12h11\"/>", "BBK": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2\"/><path d=\"M9 9h.01\"/><path d=\"M15 9h.01\"/>", "IND": "<path d=\"M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M17 18h1\"/><path d=\"M12 18h1\"/><path d=\"M7 18h1\"/>", "JWL": "<circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M12 10v2l1 1\"/><path d=\"m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05\"/><path d=\"m7.88 16.36.8 4a2 2 0 0 0 2 1.64h2.72a2 2 0 0 0 2-1.64l.8-4\"/>"};
+(function heroSlides(){
+  const slides = document.querySelectorAll(".hero-bg");
+  if(slides.length < 2) return;
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let i = 0;
+  setInterval(()=>{
+    slides[i].classList.remove("on");
+    i = (i + 1) % slides.length;
+    slides[i].classList.add("on");
+  }, 5000);
+})();
+
+(function bgSlides(){
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  setInterval(()=>{
+    document.querySelectorAll(".bg-slides").forEach(box=>{
+      const v = box.parentElement; if(!v || v.classList.contains("hidden")) return;
+      const imgs = box.querySelectorAll("img"); if(imgs.length < 2) return;
+      let i = [...imgs].findIndex(x=>x.classList.contains("on")); if(i<0) i=0;
+      imgs[i].classList.remove("on"); imgs[(i+1)%imgs.length].classList.add("on");
+    });
+  }, 6000);
+})();
+
 renderImportation();
 renderReadyProducts();
 applyTranslations();
+captureRef();
+renderReferral();
 setView("home");
 
 
