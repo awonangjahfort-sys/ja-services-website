@@ -1656,6 +1656,47 @@ function captureRef(){
 
 
 
+
+/* ===== Automatic join form (writes into the private tracker via the Apps Script link) ===== */
+Object.assign(I18N.en, {"ref_form_t": "Join now -- it's free", "ref_form_d": "Get your personal referral code and link instantly.", "ref_f_name": "Your full name", "ref_f_phone": "Your WhatsApp number", "ref_f_momo": "MTN MoMo number for payouts (optional)", "ref_f_consent": "I agree that J.A Services keeps my name and phone numbers to run the referral program.", "ref_f_btn": "Get my code and link", "ref_f_wait": "Please wait...", "ref_f_ok": "Welcome, {name}! Your referral code is:", "ref_f_keep": "Save your code and your phone number -- you need both to check your earnings.", "ref_f_invalid": "Please enter your full name and a valid phone number.", "ref_f_consent_req": "Please tick the box to agree.", "ref_f_exists": "This number is already registered. Message us on WhatsApp and we will help you get your code.", "ref_f_busy": "Many people are joining right now. Please try again in a few minutes or message us on WhatsApp.", "ref_f_err": "Could not complete your sign-up right now. Please try again or message us on WhatsApp.", "ref_or_wa": "Prefer WhatsApp?", "ref_join_wa": "Join through WhatsApp instead"});
+Object.assign(I18N.fr, {"ref_form_t": "Rejoignez-nous -- c'est gratuit", "ref_form_d": "Obtenez tout de suite votre code et votre lien de parrainage personnels.", "ref_f_name": "Votre nom complet", "ref_f_phone": "Votre numéro WhatsApp", "ref_f_momo": "N° MTN MoMo pour les versements (facultatif)", "ref_f_consent": "J'accepte que J.A Services conserve mon nom et mes numéros pour gérer le programme de parrainage.", "ref_f_btn": "Obtenir mon code et mon lien", "ref_f_wait": "Veuillez patienter...", "ref_f_ok": "Bienvenue, {name} ! Votre code de parrainage est :", "ref_f_keep": "Gardez votre code et votre numéro de téléphone -- il faut les deux pour voir vos gains.", "ref_f_invalid": "Saisissez votre nom complet et un numéro de téléphone valide.", "ref_f_consent_req": "Veuillez cocher la case pour accepter.", "ref_f_exists": "Ce numéro est déjà inscrit. Écrivez-nous sur WhatsApp et nous vous aiderons à retrouver votre code.", "ref_f_busy": "Beaucoup de personnes s'inscrivent en ce moment. Réessayez dans quelques minutes ou écrivez-nous sur WhatsApp.", "ref_f_err": "Impossible de terminer votre inscription pour le moment. Réessayez ou écrivez-nous sur WhatsApp.", "ref_or_wa": "Vous préférez WhatsApp ?", "ref_join_wa": "Rejoindre par WhatsApp"});
+(function joinStyle(){
+  const st = document.createElement("style");
+  st.textContent = ".ref-join-box{margin:0 0 20px}.ref-join-box .ref-row{margin-top:12px}.ref-consent{display:flex;gap:10px;align-items:flex-start;margin:14px 0;color:var(--ice,#cfd9ef);font-size:13px;line-height:1.5;cursor:pointer}.ref-consent input{width:20px;height:20px;margin-top:2px;flex:0 0 auto;accent-color:#E8C874}.ref-join-box .btn-gold{width:100%}.ref-ok{margin-top:16px;padding:16px;border:1px solid rgba(232,200,116,.5);border-radius:12px;background:rgba(232,200,116,.10)}.ref-code-big{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:30px;font-weight:700;color:#E8C874;letter-spacing:.08em;margin:8px 0}.ref-wa-alt{margin-top:14px}.ref-wa-alt a{color:#E8C874;text-decoration:underline;cursor:pointer}";
+  document.head.appendChild(st);
+})();
+async function submitJoin(btn){
+  const out = document.getElementById("joinOut");
+  const name = document.getElementById("jfName").value.trim();
+  const phone = document.getElementById("jfPhone").value.replace(/\D/g,"");
+  const momo = document.getElementById("jfMomo").value.replace(/\D/g,"");
+  const web = document.getElementById("jfWeb").value;
+  const err = k => { out.innerHTML = `<p class="ref-error">${t(k)}</p>`; };
+  if(name.length < 2 || phone.length < 9){ err("ref_f_invalid"); return; }
+  if(!document.getElementById("jfOk").checked){ err("ref_f_consent_req"); return; }
+  if(!EARNINGS_URL){ joinReferral(); return; }
+  btn.disabled = true; const old = btn.textContent; btn.textContent = t("ref_f_wait"); out.innerHTML = "";
+  try{
+    const q = "?action=join&name=" + encodeURIComponent(name) + "&phone=" + encodeURIComponent(phone) + "&momo=" + encodeURIComponent(momo) + "&website=" + encodeURIComponent(web);
+    const res = await fetch(EARNINGS_URL + q);
+    const d = await res.json();
+    if(d.ok){
+      const first = name.split(" ")[0];
+      out.innerHTML = `<div class="ref-ok"><p><b>${t("ref_f_ok").replace("{name}", esc(first))}</b></p><div class="ref-code-big">${esc(d.code)}</div><p class="ref-small">${t("ref_f_keep")}</p></div>`;
+      refMyCode = d.code;
+      const a = document.getElementById("refCodeInput"); if(a) a.value = d.code;
+      const b = document.getElementById("ernCode"); if(b) b.value = d.code;
+      const ph = document.getElementById("ernPhone"); if(ph) ph.value = phone;
+      buildMyLink();
+    } else if(d.error === "exists") err("ref_f_exists");
+    else if(d.error === "busy") err("ref_f_busy");
+    else if(d.error === "invalid") err("ref_f_invalid");
+    else err("ref_f_err");
+  }catch(e){ err("ref_f_err"); }
+  btn.disabled = false; btn.textContent = old;
+}
+
+function siteBase(){ return location.protocol.indexOf("http") === 0 ? location.origin + location.pathname : ""; }
 function joinReferral(){ window.open(waLink(t("ref_join_msg")), "_blank", "noopener"); }
 
 function buildMyLink(){
@@ -1706,7 +1747,22 @@ function renderReferral(){
     <h2>${t("ref_title")}</h2>
     <p class="sub" style="margin-bottom:24px;">${tp("ref_sub")}</p>
     <div class="ref-steps">${step(1)}${step(2)}${step(3)}</div>
-    <button class="btn-gold ref-join-btn" onclick="joinReferral()"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.51 2 2.04 6.48 2.04 12c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35c1.47.8 3.13 1.22 4.88 1.22 5.52 0 9.99-4.48 9.99-10S17.55 2 12.03 2zm5.82 14.2c-.25.7-1.45 1.34-2 1.4-.52.06-1.17.09-1.89-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.12s.78-2.21 1.05-2.51c.28-.3.6-.38.8-.38h.58c.19 0 .43-.07.67.51.25.6.84 2.07.91 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.13.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg>${t("ref_join")}</button>
+    <div class="info-box ref-join-box">
+      <h3 class="ref-h3">${t("ref_form_t")}</h3>
+      <p class="ref-small">${t("ref_form_d")}</p>
+      <div class="ref-row">
+        <input id="jfName" placeholder="${esc(t("ref_f_name"))}" maxlength="60" autocomplete="name">
+        <input id="jfPhone" placeholder="${esc(t("ref_f_phone"))}" maxlength="20" inputmode="tel" autocomplete="tel">
+      </div>
+      <div class="ref-row">
+        <input id="jfMomo" placeholder="${esc(t("ref_f_momo"))}" maxlength="20" inputmode="tel" autocomplete="off">
+      </div>
+      <input type="text" id="jfWeb" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+      <label class="ref-consent"><input type="checkbox" id="jfOk"><span>${t("ref_f_consent")}</span></label>
+      <button class="btn-gold" onclick="submitJoin(this)">${t("ref_f_btn")}</button>
+      <div id="joinOut"></div>
+      <p class="ref-small ref-wa-alt">${t("ref_or_wa")} <a onclick="joinReferral()">${t("ref_join_wa")}</a></p>
+    </div>
     <div class="ref-two">
     <div class="info-box">
       <h3 class="ref-h3">${t("ref_have_code")}</h3>
