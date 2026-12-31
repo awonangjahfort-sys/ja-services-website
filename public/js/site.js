@@ -1622,7 +1622,7 @@ function submitBooking(){
 const JA_WHATSAPP = "237670303644";  // business WhatsApp, international format, digits only
 const REFERRAL_PERCENT = 5;           // retail rate shown on the Refer & Earn page -- keep equal to the "Product" rate in the tracking sheet
 const REFERRAL_PERCENT_WHOLESALE = 2; // wholesale rate -- keep equal to the "Wholesale" rate in the tracking sheet
-const EARNINGS_URL = "";   // TODO: paste the Google Apps Script Web app URL here (see JA_Earnings_Script.gs). Blank = page shows "contact us on WhatsApp".
+const EARNINGS_URL = "https://script.google.com/macros/s/AKfycbySMf72rt1CVVijj1N6AH3jarotiJQsX1QQue461e3Dp_dFsSOk4da7l9mCgzzK4YQp/exec";   // TODO: paste the Google Apps Script Web app URL here (see JA_Earnings_Script.gs). Blank = page shows "contact us on WhatsApp".
 const REF_TTL_DAYS = 30;       // a visitor stays linked to the first referral link they used for this long
 const REF_KEY = "ja_ref";
 
