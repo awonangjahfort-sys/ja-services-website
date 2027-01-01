@@ -1401,7 +1401,7 @@ async function orderNewArrival(id){
   const p = newArrivals.find(x => x.id === id);
   if(!p) return;
   const message = `Hi J.A Services, I'd like to order: ${p.name} -- ${fmt(p.price_xaf)}. Please confirm availability and payment details.${currentRef() ? "\n\nRef: " + currentRef() : ""}`;
-  await saveRequest("product_order", p.name, p.price_xaf);
+  await saveRequest("product_order", p.name, p.price_xaf, "retail");
   window.open(waLink(message), "_blank");
 }
 
@@ -1513,7 +1513,7 @@ function handleCheckoutClick(event){
   if(event.currentTarget.classList.contains("btn-disabled") || !href || href === "#") return false;
   requireAuth().then(async ok => {
     if(!ok) return;
-    await saveRequest("product_order", window.cartCheckoutSummary || "Product order", window.cartCheckoutTotal || null);
+    await saveRequest("product_order", window.cartCheckoutSummary || "Product order", window.cartCheckoutTotal || null, priceMode);
     window.open(href, "_blank");
     cart = {};
     updateCartCount();
@@ -1528,13 +1528,13 @@ async function selectTier(tier){
   document.getElementById("payBtn").textContent = label;
   mcStep("pay");
 }
-async function saveRequest(type, summary, amountXaf){
+async function saveRequest(type, summary, amountXaf, priceModeUsed){
   try{
     const _r = (typeof currentRef === "function") ? currentRef() : ""; if(_r) summary = summary + " [Ref: " + _r + "]";
     await fetch("/api/purchase-requests", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({ type, summary, amountXaf })
+      body: JSON.stringify({ type, summary, amountXaf, refCode: _r || null, priceMode: priceModeUsed || null })
     });
   }catch(e){
     // Non-fatal -- don't block the WhatsApp flow if this fails.

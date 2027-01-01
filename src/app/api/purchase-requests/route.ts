@@ -17,12 +17,23 @@ export async function POST(req: Request) {
   }
 
   const body = await req.json();
-  const { type, summary, amountXaf, contactPhone } = body as {
+  const { type, summary, amountXaf, contactPhone, refCode, priceMode } = body as {
     type: "masterclass" | "consultation" | "product_order";
     summary: string;
     amountXaf?: number;
     contactPhone?: string;
+    refCode?: string | null;
+    priceMode?: string | null;
   };
+
+  // Referral: only J.A Products orders can earn a commission. The code is
+  // cleaned here; the real checks (code exists, is active, not the buyer's
+  // own) happen later when the order is marked Delivered.
+  const cleanRef =
+    type === "product_order" && typeof refCode === "string"
+      ? refCode.toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 20)
+      : "";
+  const cleanMode = priceMode === "wholesale" ? "wholesale" : "retail";
 
   if (!type || !summary) {
     return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
@@ -36,6 +47,8 @@ export async function POST(req: Request) {
       summary,
       amount_xaf: amountXaf ?? null,
       contact_phone: contactPhone ?? null,
+      ref_code: cleanRef.length >= 2 ? cleanRef : null,
+      price_mode: type === "product_order" ? cleanMode : null,
     })
     .select()
     .single();

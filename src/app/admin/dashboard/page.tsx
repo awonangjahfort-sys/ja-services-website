@@ -17,6 +17,9 @@ type Request = {
   amount_xaf: number | null;
   status: string;
   contact_phone: string | null;
+  ref_code: string | null;
+  price_mode: string | null;
+  commission_logged_at: string | null;
   created_at: string;
   profiles: { full_name: string | null; phone: string | null } | null;
 };
@@ -36,6 +39,7 @@ export default function AdminDashboardPage() {
     confirmedRevenue: 0,
   });
   const [filter, setFilter] = useState<"all" | "pending" | "confirmed">("pending");
+  const [notice, setNotice] = useState<string>("");
 
   useEffect(() => {
     (async () => {
@@ -117,8 +121,39 @@ export default function AdminDashboardPage() {
     const next = STAGES[idx + 1];
     if (!next) return;
     await supabase.from("purchase_requests").update({ status: next }).eq("id", id);
+    if (next === "delivered") await logCommission(id);
     load();
   }
+
+  // When an order is Delivered (product received, money already in), the
+  // referrer's commission is added to the earnings sheet automatically.
+  async function logCommission(id: string) {
+    setNotice("");
+    try {
+      const res = await fetch("/api/admin/commission", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id }),
+      });
+      const data = await res.json();
+      if (data.ok) {
+        const msg: Record<string, string> = {
+          logged: "Delivered. The referral commission was added to the earnings sheet.",
+          already_logged: "Commission was already recorded for this order.",
+          no_referral: "Delivered. This order had no referral code, so no commission.",
+          duplicate: "Commission was already recorded for this order.",
+          skipped_unknown_code: "Delivered. The referral code is not in the sheet, so no commission was added.",
+        };
+        setNotice(msg[data.result] || "Delivered. Referral commission handled.");
+      } else {
+        setNotice("Delivered, but the commission was NOT added: " + (data.error || "unknown problem") + " Use the Retry button on the order.");
+      }
+    } catch {
+      setNotice("Delivered, but the commission was NOT added (no connection). Use the Retry button on the order.");
+    }
+  }
+
+  const RATE: Record<string, number> = { retail: 0.05, wholesale: 0.02 };
 
   if (checking) {
     return (
@@ -181,6 +216,15 @@ export default function AdminDashboardPage() {
           ))}
         </div>
 
+        {notice && (
+          <div
+            className="mb-4 rounded p-3 text-sm"
+            style={{ background: "rgba(232,200,116,0.15)", color: cream, border: "1px solid rgba(232,200,116,0.4)" }}
+          >
+            {notice}
+          </div>
+        )}
+
         <div className="flex flex-col gap-3">
           {visible.map((r) => (
             <div
@@ -206,6 +250,14 @@ export default function AdminDashboardPage() {
                 {r.profiles?.full_name || "Unknown"} · {r.profiles?.phone || r.contact_phone || "—"} ·{" "}
                 {new Date(r.created_at).toLocaleString()}
               </div>
+              {r.type === "product_order" && r.ref_code && (
+                <div className="mb-3 text-sm" style={{ color: gold }}>
+                  Referral {r.ref_code} ·{" "}
+                  {Math.round((RATE[r.price_mode || "retail"] || 0.05) * 100)}% ={" "}
+                  {Math.round((r.amount_xaf || 0) * (RATE[r.price_mode || "retail"] || 0.05)).toLocaleString()} XAF ·{" "}
+                  {r.commission_logged_at ? "commission recorded" : "paid out when marked Delivered"}
+                </div>
+              )}
               <div className="flex items-center gap-2">
                 <span
                   className="rounded px-2 py-0.5 text-xs capitalize"
@@ -234,6 +286,21 @@ export default function AdminDashboardPage() {
                     </button>
                   </>
                 )}
+                {r.type === "product_order" &&
+                  r.status === "delivered" &&
+                  r.ref_code &&
+                  !r.commission_logged_at && (
+                    <button
+                      onClick={async () => {
+                        await logCommission(r.id);
+                        load();
+                      }}
+                      className="ml-auto rounded px-3 py-1 text-sm font-semibold"
+                      style={{ background: gold, color: navy }}
+                    >
+                      Retry referral commission
+                    </button>
+                  )}
                 {r.type === "product_order" &&
                   ["confirmed", "processing", "shipped"].includes(r.status) && (
                     <button
